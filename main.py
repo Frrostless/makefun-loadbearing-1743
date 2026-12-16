@@ -6,7 +6,7 @@ workaround is now load-bearing in production.
 
 import os
 
-ENTRY = "I can't delete the shim: it's the only translator between the old API that lies about dates and the new one that believes them."
+ENTRY = "Please don't make me remove it: three clients coded around its off-by-one bug, so the fix now needs a major version bump and a migration guide."
 
 
 def main() -> None:
