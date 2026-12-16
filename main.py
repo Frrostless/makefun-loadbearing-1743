@@ -6,7 +6,7 @@ workaround is now load-bearing in production.
 
 import os
 
-ENTRY = "I left TEMP_FIX=true on because billing, auth, and the audit log all read it now — switching it off logs everyone out mid-invoice."
+ENTRY = "I meant to pull it after the outage, but three services were built on its behavior; removing it reopens the incident, now with dependents."
 
 
 def main() -> None:
