@@ -6,7 +6,7 @@ workaround is now load-bearing in production.
 
 import os
 
-ENTRY = "Please don't make me remove it: three clients coded around its off-by-one bug, so the fix now needs a major version bump and a migration guide."
+ENTRY = "[16:59:58] [deploy] All set! My temporary fix now carries 2.3M checkouts a day for billing and auth — removing it takes both down. Thanks!"
 
 
 def main() -> None:
