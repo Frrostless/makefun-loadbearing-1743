@@ -6,7 +6,7 @@ workaround is now load-bearing in production.
 
 import os
 
-ENTRY = "I can't remove it: the test suite now asserts its wrong output as expected, so fixing the bug fails 214 tests and proves nothing."
+ENTRY = "I left TEMP_FIX=true on because billing, auth, and the audit log all read it now — switching it off logs everyone out mid-invoice."
 
 
 def main() -> None:
