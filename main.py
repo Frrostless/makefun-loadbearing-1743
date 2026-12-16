@@ -6,7 +6,7 @@ workaround is now load-bearing in production.
 
 import os
 
-ENTRY = "I meant to pull it after the outage, but three services were built on its behavior; removing it reopens the incident, now with dependents."
+ENTRY = "I can't delete the shim: it's the only translator between the old API that lies about dates and the new one that believes them."
 
 
 def main() -> None:
