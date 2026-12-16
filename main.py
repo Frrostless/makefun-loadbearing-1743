@@ -1,15 +1,16 @@
 """Load-Bearing Excuse: The One-Line Contest.
 
-One short line: the excuse an AI agent gives for why its temporary
-workaround is now load-bearing in production. Orthogonal v7 after the
-log-format champion scored 42.22% in round 1: mechanism-reversal
-cluster — the temporary flag quietly became the permission system,
-so flipping it off locks out the very admin who would flip it back.
+Final-window version: the workaround's error message became the
+API contract, so fixing that typo is a breaking change.
 """
 
 import os
 
-ENTRY = "My feature flag defaulted to on, so 'temporary' became the permission system; flipping it logs out every admin, including the one who'd flip it back."
+ENTRY = (
+    "The workaround's error message became the API contract; 40,000 "
+    "clients now parse 'oopsie, retry' and fixing the typo is a "
+    "breaking change."
+)
 
 
 def main() -> None:
